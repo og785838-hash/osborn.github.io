@@ -1,5 +1,11 @@
 [
   {
+    "title": "AuthNet",
+    "date": { "day": 31, "month": 7, "year": 2026 },
+    "img": "authnet.png",
+    "link": "https://github.com/osborndev/AuthNet"
+  },
+  {
     "title": "CUBECODE Compiler",
     "date": { "day": 20, "month": 4, "year": 2026 },
     "img": "cubecode.png",
